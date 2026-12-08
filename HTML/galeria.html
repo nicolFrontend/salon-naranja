@@ -1,0 +1,428 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>galeria</title>
+    <link rel="stylesheet" href="../CSS/styles.css">
+
+</head>
+<body>
+        <!-- ==========================================================
+     1. HEADER Y NAVBBAR
+     aqui comienza la estructura de mi barra de navegacion
+     Contiene la identidad visual el logo y el menu de navegacion
+     ============================================================-->
+        <header class="header">
+
+         <div class="contenedor header-contenido">
+            <!--Logo del proyecto-->
+            <div class="logo">
+                <a href="/index.html">Salon<span>Naranja</span></a>
+            </div>
+
+            <!--Menu de navegacion principal -->
+            <nav class="navbar">
+                <ul>
+                    <li> <a href="/index.html">inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html" class="activo">Galeria</a></li>
+                    <li><a href="contactos.html">Contacto</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+        </header>
+
+        <!--Encabezado de la pagina-->
+        <section class="banner-pagina">
+            <div class="contenedor">
+                <h1>Galeria de fotos</h1>
+                <p>Conoce nuestras instalaciones y los momentos especiales celebrados en salón Naranja</p>
+            </div>
+        </section>
+
+        <!--==============================================================
+        SECCION PRINCIPAL: GALERIA CON IMAGENES LOCALES
+        =================================================================-->
+
+    <main class="seccion contenedor">
+         <div class="galeria-grid">
+                <!--Foto 1: Destacada(Salón Principal) -RUTAS RELATIVAS El atributo src=img/nombre-archivo.jpg le indica al navegador que busque dentro de la carpeta "img" situada al mismo nivel que este HTML.-->
+                
+                <!--Foto 1 Destacada del (Salón principal)-->
+                <article class="galeria-item">
+                    <img src="../IMG/Salón_ principal.jpg"  alt="Salón Principal Decorado">
+                    <div class="galeria-capa">
+                        <h3>Salón Principal</h3>
+                        <p>Capacidad para 150 invitados con pista iluminada</p>
+                    </div>
+                </article>
+
+                <!--Foto 2 Mesas Dulces -->
+                <article class="galeria-item">
+                    <img src="../IMG/Mesa_Dulce.Png"  alt="Falta imagen del dulce">
+                    <div class="galeria-capa">
+                        <h3>Mesa dulce</h3>
+                        <p>Ambientación temática para cumpleaños</p>
+                    </div>
+                </article>
+               
+                 <!--Foto 3 Áerea infantil -->
+                <article class="galeria-item">
+                    <img src="../IMG/pelotero rosa.jpg"  alt="Falta imagen del dulce">
+                    <div class="galeria-capa">
+                        <h3>Jardín de juegos infantiles</h3>
+                        <p>Juegos supervisados y seguros</p>
+                    </div>
+                </article>
+
+                <!-- Foto 4: Jardín Exterior -->
+              <article class="galeria-item">
+                     <img src="../IMG/JARDIN EXTERIORR.avif" alt="Jardín y luces">
+
+                    <div class="galeria-capa">
+                        <h3>Jardín Exterior</h3>
+                        <p>Ideal para fotos de bienvenida al atardecer</p>
+                    </div>
+                </article>
+
+                <!--Foto 5: Catering -->
+                <article class="galeria-item">
+                    <img src="../IMG/CATERINGG.jpg" alt="Platos de catering">
+
+                    <div class="galeria-capa">
+                        <h3>Servivio de Catering</h3>
+                        <p>Presentación impecable en cada plato</p>
+                    </div>
+                </article> 
+
+                <!-- Foto 6: Pista y DJ -->
+                <article class="galeria-item">
+                    <img src="../IMG/Pista y DJ.PNG" alt="Cabina de DJ e iluminación">
+
+                    <div class="galeria-capa"></div>
+                        <h3>Pista y DJ</h3>
+                        <p>Sonido envolvente e iluminación robotizada</p>
+                    </div>
+                </article>
+  </div>
+ </main>
+
+
+ <!--=============================================================-
+      4. FOOTER (Pie de página)  
+      Información institucional, enlaces secundarios y copyrigth.
+     =====================================-->
+    <footer class="footer">
+        <div class="contenedor footer-contenido">
+            <div class="footer-info">
+                 <h3>Salón Naranja</h3>
+                 <p>Creando recuerdos desde 2015.</p>
+            </div>
+
+            <div class="footer-contacto"></div>
+                 <p> Av. Principal #1234</p>
+                 <p> +54 370 400-0000</p>
+             </div>
+
+            <div class="footer-copy">
+                 <p>&copy; 2026 Salón Naranja. Todos los derechos reservados.</p>
+            </div>
+        </div>
+
+        <div class="footer-copy">
+            <p>&copy; 2026 Salón Naranja. Todos los derechos reservados.</p>
+        </div>
+     </footer>
+
+
+       <!-- MODAL / VISOR DE IMÁGENES -->
+     
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galería - Salón Naranja</title>
+
+    <!-- Conexión con CSS -->
+    <link rel="stylesheet" href="../CSS/styles.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         1. HEADER Y NAVBAR
+    =========================================== -->
+
+    <header class="header">
+
+        <div class="contenedor header-contenido">
+
+            <!-- Logo -->
+            <div class="logo">
+                <a href="../index.html">Salon<span>Naranja</span></a>
+            </div>
+
+            <!-- Menú de navegación -->
+            <nav class="navbar">
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="servicios.html">Servicios</a></li>
+                    <li><a href="galeria.html" class="activo">Galería</a></li>
+                    <li><a href="contactos.html">Contacto</a></li>
+                </ul>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==========================================
+         2. ENCABEZADO DE LA PÁGINA
+    =========================================== -->
+
+    <section class="banner-pagina">
+
+        <div class="contenedor">
+
+            <h1>Galería de fotos</h1>
+
+            <p>
+                Conoce nuestras instalaciones y los momentos
+                especiales celebrados en Salón Naranja.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         3. SECCIÓN PRINCIPAL: GALERÍA
+    =========================================== -->
+
+    <main class="seccion contenedor">
+
+        <div class="galeria-grid">
+
+            <!-- FOTO 1: SALÓN PRINCIPAL -->
+
+            <article class="galeria-item">
+
+                <img src="../IMG/Salón_ principal.jpg"
+                     alt="Salón Principal Decorado">
+
+                <div class="galeria-capa">
+                    <h3>Salón Principal</h3>
+                    <p>Capacidad para 150 invitados  con pista iluminada.</p>
+                </div>
+
+            </article>
+
+
+            <!-- FOTO 2: MESA DULCE -->
+
+            <article class="galeria-item">
+
+                <img src="../IMG/Mesa_Dulce.Png"
+                     alt="Mesa Dulce">
+
+                <div class="galeria-capa">
+
+                    <h3>Mesa Dulce</h3>
+
+                    <p>
+                        Ambientación temática para cumpleaños.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- FOTO 3: ÁREA INFANTIL -->
+
+            <article class="galeria-item">
+
+                <img src="../IMG/pelotero rosa.jpg"
+                     alt="Pelotero infantil">
+
+                <div class="galeria-capa">
+
+                    <h3>Jardín de juegos infantiles</h3>
+
+                    <p>
+                        Juegos supervisados y seguros.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- FOTO 4: JARDÍN EXTERIOR -->
+
+            <article class="galeria-item">
+
+                <img src="../IMG/JARDIN EXTERIORR.avif"
+                     alt="Jardín y luces">
+
+                <div class="galeria-capa">
+
+                    <h3>Jardín Exterior</h3>
+
+                    <p>
+                        Ideal para fotos de bienvenida al atardecer.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- FOTO 5: CATERING -->
+
+            <article class="galeria-item">
+
+                <img src="../IMG/CATERINGG.jpg"
+                     alt="Platos de catering">
+
+                <div class="galeria-capa">
+
+                    <h3>Servicio de Catering</h3>
+
+                    <p>
+                        Presentación impecable en cada plato.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <!-- FOTO 6: PISTA Y DJ -->
+
+            <article class="galeria-item">
+
+                <img src="../IMG/Pista y DJ.PNG"
+                     alt="Cabina de DJ e iluminación">
+
+                <div class="galeria-capa">
+
+                    <h3>Pista y DJ</h3>
+
+                    <p>
+                        Sonido envolvente e iluminación robotizada.
+                    </p>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </main>
+
+
+    <!-- ==========================================
+         4. FOOTER (PIE DE PÁGINA)
+    =========================================== -->
+
+    <footer class="footer">
+
+        <div class="contenedor footer-contenido">
+
+            <div class="footer-info">
+
+                <h3>Salón Naranja</h3>
+
+                <p>Creando recuerdos desde 2015.</p>
+
+            </div>
+
+
+            <div class="footer-contacto">
+
+                <p>Av. Principal #1234</p>
+
+                <p>+54 370 400-0000</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-copy">
+
+            <p>
+                &copy; 2026 Salón Naranja.
+                Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ==========================================
+         5. MODAL / VISOR DE IMÁGENES
+    =========================================== -->
+
+    <div id="modal" class="modal">
+
+        <!-- Botón para cerrar -->
+        <span id="modal-cerrar" class="modal-cerrar">
+            &times;
+        </span>
+
+        <!-- Imagen ampliada -->
+        <img id="modal-img"
+             class="modal-contenido"
+             src=""
+             alt="Imagen ampliada">
+
+        <!-- Título de la imagen -->
+        <p id="modal-titulo" class="modal-caption"></p>
+
+    </div>
+
+
+    <!-- ==========================================
+         6. CONEXIÓN CON JAVASCRIPT
+    =========================================== -->
+
+    <script src="../js/Galeria.js"></script>
+
+</body>
+
+</html>
+
+  </body>
+  </html>
+  
+<!--MODAL CON CARRUSEL DE NAVEGACIÓN -->
+<div> id="modal" class="modal">
+    <span id="modal-cerrar" class="modal-cerrar">&times</span>
+
+    <!-- Botón Flecha Izquierda --> 
+    <button id="btn-anterior" class="modal-flecha" flecha-izq" aria-label="Anterior">&#10094;</button>
+
+    <div class="modal-contenido-wrapper">
+        <img id="modal-imagen" class="modal-contenido" src="" alt=""="Imagen ampliada">
+        <p id="modal-titulo" class="modal-caption"></p>
+</div>
+
+    <!--Botón Flecha Derecha -->
+    <button id="btn-siguiente" class="modal-flecha" flecha-der" aria-label="Siguiente">&#10095</button>
+</div>
+
+<!-- Script exclusivo para la lógica de la Galería -->
+ <script src="../js/modal.js"></script>
+ <script src="../js/carrusel.js"></script>
